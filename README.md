@@ -11,7 +11,7 @@ After debugging issues in two earlier board revisions, the current working proto
 - **Adapted EEG headset** (OpenBCI Ultracortex Mark IV frame) with custom 3D-printed gel-channel electrode holders for cup electrodes.
 - **Custom recording and test software** (MicroPython firmware + Python acquisition and analysis tools), run strictly on battery power whenever connected to a person.
 
-*(Hardware photo will be added here once photographed on the bench.)*
+![Custom 4-layer ADS1299 + Raspberry Pi Pico EEG PCB](assets/pcb.jpg)
 
 ## Verified Bench Tests (No Subject Connected)
 
